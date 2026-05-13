@@ -1,0 +1,51 @@
+<svg width="780" height="760" viewBox="0 0 780 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="780" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4D8C7" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#F3E6D8" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="80" x2="780" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6EC" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFF6EC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M631 58C506.5 8.50002 329.3 26.2 205.5 134.5C78.5 245.5 14 444.5 58 587.5" stroke="url(#g2)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M723 280C683.5 174 563.9 100.5 436.5 108C316.5 115 190 192.5 126 294.5C62 396.5 64 547.5 164.5 644.5" stroke="url(#g2)" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M726 425C683.5 372.5 615.3 342.6 541.5 337C438.5 329 339 372.5 279.5 449.5C220 526.5 224 626.5 290.5 701" stroke="url(#g2)" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="562" cy="431" r="160" stroke="url(#g1)" stroke-width="2" />
+  <g opacity="0.56" fill="#FFF3E7">
+    <circle cx="633" cy="360" r="2.4" />
+    <circle cx="652" cy="360" r="2.4" />
+    <circle cx="671" cy="360" r="2.4" />
+    <circle cx="690" cy="360" r="2.4" />
+    <circle cx="709" cy="360" r="2.4" />
+    <circle cx="623" cy="381" r="2.4" />
+    <circle cx="642" cy="381" r="2.4" />
+    <circle cx="661" cy="381" r="2.4" />
+    <circle cx="680" cy="381" r="2.4" />
+    <circle cx="699" cy="381" r="2.4" />
+    <circle cx="718" cy="381" r="2.4" />
+    <circle cx="614" cy="402" r="2.4" />
+    <circle cx="633" cy="402" r="2.4" />
+    <circle cx="652" cy="402" r="2.4" />
+    <circle cx="671" cy="402" r="2.4" />
+    <circle cx="690" cy="402" r="2.4" />
+    <circle cx="709" cy="402" r="2.4" />
+    <circle cx="728" cy="402" r="2.4" />
+    <circle cx="623" cy="423" r="2.4" />
+    <circle cx="642" cy="423" r="2.4" />
+    <circle cx="661" cy="423" r="2.4" />
+    <circle cx="680" cy="423" r="2.4" />
+    <circle cx="699" cy="423" r="2.4" />
+    <circle cx="718" cy="423" r="2.4" />
+    <circle cx="633" cy="444" r="2.4" />
+    <circle cx="652" cy="444" r="2.4" />
+    <circle cx="671" cy="444" r="2.4" />
+    <circle cx="690" cy="444" r="2.4" />
+    <circle cx="709" cy="444" r="2.4" />
+    <circle cx="642" cy="465" r="2.4" />
+    <circle cx="661" cy="465" r="2.4" />
+    <circle cx="680" cy="465" r="2.4" />
+    <circle cx="699" cy="465" r="2.4" />
+  </g>
+</svg>
